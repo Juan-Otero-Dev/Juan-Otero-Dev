@@ -1,6 +1,12 @@
+<img src="docs/hero.gif" width="100%" alt="A person with a heavy pack struggles to climb growing stacks until a small drone lifts them up and carries the pack away. The words read: Measuring what technology really costs people. Juan Otero.">
+
 # Juan Otero
 
-Most software is built for the people who already find technology easy. I build for everyone else: the clerk who needs an order sorted right the first time, the store owner who wants to know why a page is slow, the auditor who needs proof that a record was never touched. I am the Principal Engineer & Systems Architect for [MadaStack](https://www.madastack.com), where we make dependable tools for government, business, and everyday life.
+**Every new tool promises to save you work. I research where that work goes.**
+
+A faster form can leave a clerk fixing mistakes by hand. A new app can hand the same job back to you a week later. I call this recursive burden transfer: one burden can't end until it creates another one, for someone else or for you.
+
+My research asks who is better off when technology takes work away. It also proposes a way to build systems that carry the work themselves and then check that it stayed gone. The method is still a proposal and has not been validated yet.
 
 ## What I am building in public
 
